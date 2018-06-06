@@ -73,4 +73,7 @@ front serve -p <your_port> -h <your_ip>
 # or
 npm start
 ```
+
+Check your developer tool in Network tab. ;)
+
 You can check check this [repo](https://github.com/radonirinamaminiaina/wfo-lazy-loading) and clone or download then try yours.
